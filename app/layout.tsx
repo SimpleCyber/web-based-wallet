@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Mnemonic Generator",
-  description: "Secure BIP-39 phrase generator and validator",
+  title: "Web Base Wallet",
+  description: "Generate Public & Private key for sol, eth, and bit",
 };
 
 export default function RootLayout({
